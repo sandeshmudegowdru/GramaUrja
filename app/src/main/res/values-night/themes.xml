@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.GramaUrja" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#81C784</item>
+        <item name="colorOnPrimary">#003910</item>
+        <item name="colorPrimaryContainer">#104718</item>
+        <item name="colorOnPrimaryContainer">#C8E6C9</item>
+        <item name="colorSecondary">#FFD54F</item>
+        <item name="colorOnSecondary">#1C1C1C</item>
+        <item name="android:statusBarColor">#1B2E1F</item>
+        <item name="android:navigationBarColor">#121412</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+</resources>

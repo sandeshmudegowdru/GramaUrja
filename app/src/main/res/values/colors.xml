@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_primary">#2E7D32</color>
+    <color name="md_theme_on_primary">#FFFFFF</color>
+    <color name="md_theme_primary_container">#C8E6C9</color>
+    <color name="md_theme_on_primary_container">#1B5E20</color>
+    <color name="md_theme_secondary">#F9A825</color>
+    <color name="md_theme_on_secondary">#1C1C1C</color>
+    <color name="md_theme_background">#F5F9F5</color>
+    <color name="md_theme_on_background">#1A1C1A</color>
+    <color name="md_theme_surface">#FFFFFF</color>
+    <color name="md_theme_on_surface">#1A1C1A</color>
+    <color name="md_theme_surface_variant">#E0E4DF</color>
+    <color name="md_theme_error">#BA1A1A</color>
+</resources>

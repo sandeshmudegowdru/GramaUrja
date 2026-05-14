@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/dashboardFragment"
+        android:icon="@drawable/ic_power_on"
+        android:title="@string/home" />
+    <item
+        android:id="@+id/pumpTimerFragment"
+        android:icon="@drawable/ic_power_logo"
+        android:title="@string/pump_timer" />
+    <item
+        android:id="@+id/historyFragment"
+        android:icon="@drawable/ic_power_off"
+        android:title="@string/history" />
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@drawable/ic_power_logo"
+        android:title="@string/profile" />
+</menu>

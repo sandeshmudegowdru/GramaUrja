@@ -1,0 +1,48 @@
+{
+  "zones": {
+    "ZN-NORTH-01": {
+      "name": "North Feeder 01"
+    },
+    "ZN-SOUTH-02": {
+      "name": "South Feeder 02"
+    }
+  },
+  "users": {
+    "REPLACE_WITH_FIREBASE_AUTH_UID": {
+      "name": "Demo Farmer",
+      "phone": "+9198XXXXXXX",
+      "village": "Kolar Gold Fields",
+      "zoneId": "ZN-NORTH-01",
+      "zoneName": "North Feeder 01",
+      "admin": true,
+      "fcmToken": ""
+    }
+  },
+  "powerStatus": {
+    "ZN-NORTH-01": {
+      "status": "ON",
+      "timestamp": 1715242200000,
+      "updatedBy": "Demo Farmer",
+      "updatedByUid": "REPLACE_WITH_FIREBASE_AUTH_UID",
+      "zoneName": "North Feeder 01"
+    }
+  },
+  "powerHistory": {
+    "ZN-NORTH-01": {
+      "demo_push_1": {
+        "status": "OFF",
+        "timestamp": 1715238600000,
+        "updatedBy": "Neighbour A",
+        "updatedByUid": "uid_neighbour_a",
+        "zoneName": "North Feeder 01"
+      },
+      "demo_push_2": {
+        "status": "ON",
+        "timestamp": 1715242200000,
+        "updatedBy": "Demo Farmer",
+        "updatedByUid": "REPLACE_WITH_FIREBASE_AUTH_UID",
+        "zoneName": "North Feeder 01"
+      }
+    }
+  }
+}

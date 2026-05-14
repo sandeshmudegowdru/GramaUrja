@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಗ್ರಾಮ-ಊರ್ಜಾ</string>
+    <string name="tagline">ಗ್ರಾಮೀಣ ವಿದ್ಯುತ್ ಸ್ಥಿತಿಯನ್ನು ಒಟ್ಟಾಗಿ ಮೇಲ್ವಿಚಾರಣೆ</string>
+
+    <string name="login">ಲಾಗಿನ್</string>
+    <string name="register">ನೋಂದಣಿ</string>
+    <string name="logout">ಲಾಗ್ ಔಟ್</string>
+    <string name="email">ಇಮೇಲ್</string>
+    <string name="password">ಪಾಸ್ವರ್ಡ್</string>
+    <string name="full_name">ಪೂರ್ಣ ಹೆಸರು</string>
+    <string name="phone">ಫೋನ್ ಸಂಖ್ಯೆ</string>
+    <string name="village">ಗ್ರಾಮ</string>
+    <string name="zone">ಟ್ರಾನ್ಸ್ಫಾರ್ಮರ್ ವಲಯ</string>
+    <string name="zone_hint">ವಲಯ ID ಆಯ್ಕೆಮಾಡಿ ಅಥವಾ ನಮೂದಿಸಿ</string>
+    <string name="already_have_account">ಈಗಾಗಲೇ ಖಾತೆ ಇದೆಯೇ? ಲಾಗಿನ್</string>
+    <string name="need_account">ಹೊಸ ಬಳಕೆದಾರ? ಖಾತೆ ತೆರೆಯಿರಿ</string>
+
+    <string name="dashboard_title">ಡ್ಯಾಶ್‌ಬೋರ್ಡ್</string>
+    <string name="current_power_status">ಪ್ರಸ್ತುತ ವಿದ್ಯುತ್ ಸ್ಥಿತಿ</string>
+    <string name="power_on">ವಿದ್ಯುತ್ ಆನ್</string>
+    <string name="power_off">ವಿದ್ಯುತ್ ಆಫ್</string>
+    <string name="power_unknown">ಅಜ್ಞಾತ</string>
+    <string name="last_updated">ಕೊನೆಯ ನವೀಕರಣ</string>
+    <string name="updated_by">ನವೀಕರಿಸಿದವರು</string>
+    <string name="zone_label">ವಲಯ</string>
+    <string name="pump_timer">ಪಂಪ್ ಟೈಮರ್</string>
+    <string name="history">ಇತಿಹಾಸ</string>
+    <string name="profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="home">ಮುಖಪುಟ</string>
+    <string name="analytics">ವಿಶ್ಲೇಷಣೆ</string>
+    <string name="admin_panel">ನಿರ್ವಾಹಕ ಪ್ಯಾನೆಲ್</string>
+
+    <string name="crop_type">ಬೆಳೆ ಪ್ರಕಾರ</string>
+    <string name="land_size_acres">ಭೂಮಿ ಗಾತ್ರ (ಎಕರೆ)</string>
+    <string name="pump_hp">ಪಂಪ್ HP</string>
+    <string name="calculate_duration">ಅವಧಿ ಲೆಕ್ಕಹಾಕಿ</string>
+    <string name="recommended_duration">ಶಿಫಾರಸು ಮಾಡಿದ ನೀರಾವರಿ ಸಮಯ</string>
+    <string name="minutes_format">%1$d ನಿಮಿಷಗಳು</string>
+
+    <string name="crop_paddy">ಭತ್ತ</string>
+    <string name="crop_sugarcane">ಕಬ್ಬು</string>
+    <string name="crop_coconut">ತೆಂಗು</string>
+    <string name="crop_tomato">ಟೊಮ್ಯಾಟೊ</string>
+
+    <string name="history_title">ವಿದ್ಯುತ್ ಇತಿಹಾಸ</string>
+    <string name="search_history">ಇತಿಹಾಸ ಹುಡುಕಿ</string>
+    <string name="filter_zone">ವಲಯದಿಂದ ಶೋಧಿಸಿ</string>
+    <string name="history_filter_my_zone">ನನ್ನ ವಲಯ</string>
+    <string name="history_filter_all">ಎಲ್ಲಾ ಸಂಗ್ರಹಿತ ವಲಯಗಳು</string>
+
+    <string name="profile_title">ನಿಮ್ಮ ಪ್ರೊಫೈಲ್</string>
+    <string name="save_profile">ಪ್ರೊಫೈಲ್ ಉಳಿಸಿ</string>
+
+    <string name="admin_zones">ವಲಯ ನಿರ್ವಹಣೆ</string>
+    <string name="admin_add_zone">ವಲಯ ಸೇರಿಸಿ</string>
+    <string name="admin_zone_id">ವಲಯ ID</string>
+    <string name="admin_zone_name">ಪ್ರದರ್ಶನ ಹೆಸರು</string>
+    <string name="admin_reports">ವರದಿಗಳ ಅವಲೋಕನ</string>
+    <string name="admin_history_cleanup">ಇತ್ತೀಚಿನ ನವೀಕರಣಗಳು (ಅಳಿಸಲು ತಟ್ಟಿ)</string>
+    <string name="total_zones">ಒಟ್ಟು ವಲಯಗಳು</string>
+    <string name="total_history_entries">ಒಟ್ಟು ಇತಿಹಾಸ ದಾಖಲೆಗಳು</string>
+    <string name="admin_report_summary">%1$d ವಲಯಗಳು • %2$d ಇತಿಹಾಸ ದಾಖಲೆಗಳು</string>
+    <string name="delete_entry">ದಾಖಲೆ ಅಳಿಸಿ</string>
+
+    <string name="loading">ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
+    <string name="error_generic">ಯಾವುದೋ ತಪ್ಪು ಸಂಭವಿಸಿದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="offline_cached">ಕ್ಯಾಶ್ ಡೇಟಾ ತೋರಿಸಲಾಗುತ್ತಿದೆ (ಆಫ್‌ಲೈನ್)</string>
+    <string name="voice_alerts">ಧ್ವನಿ ಎಚ್ಚರಿಕೆಗಳು (ಕನ್ನಡ)</string>
+    <string name="language">ಭಾಷೆ</string>
+
+    <string name="notification_channel_power">ವಿದ್ಯುತ್ ಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="notification_power_on_title">ವಿದ್ಯುತ್ ಆನ್ ಆಗಿದೆ</string>
+    <string name="notification_power_off_title">ವಿದ್ಯುತ್ ಆಫ್ ಆಗಿದೆ</string>
+    <string name="notification_power_body_zone">ವಲಯ %1$s ಅನ್ನು %2$s ನವೀಕರಿಸಿದ್ದಾರೆ</string>
+
+    <string name="analytics_title">ವಾರದ ON ಅನುಪಾತ</string>
+    <string name="analytics_description">ಸ್ಥಳೀಯ ಇತಿಹಾಸದಿಂದ ON ಓದುವಿಕೆಗಳ ಅಂದಾಜು ಪ್ರಮಾಣ (ಡೆಮೋ)</string>
+</resources>
