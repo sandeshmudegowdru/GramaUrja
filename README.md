@@ -73,3 +73,4 @@ Then builds use `./gradlew assembleDebug`.
 
 Provided as-is for academic submission; tighten Firebase rules and secrets before any production deployment.
 # GramaUrja
+# GramaUrja
